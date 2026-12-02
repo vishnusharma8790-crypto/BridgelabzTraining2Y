@@ -1,0 +1,43 @@
+TC-3: Merge Sort Time Complexity
+
+Sample Array: {8, 61, 2, 3, 4, 0}
+
+Division Tree:
+
+           [8, 61, 2, 3, 4, 0]
+             /           \
+        [8, 61, 2]      [3, 4, 0]
+         /    \          /    \
+       [8]  [61, 2]   [3]   [4, 0]
+             /  \            /  \
+           [61] [2]        [4]  [0]
+
+Recurrence Relation:
+
+T(n) = 2T(n/2) + O(n)
+
+Using Recursion Tree Method:
+
+Level 0 = n
+Level 1 = 2 * (n/2) = n
+Level 2 = 4 * (n/4) = n
+Level 3 = 8 * (n/8) = n
+
+Number of levels = log2 n
+
+Total Work = n * log2 n
+
+Therefore, time complexity = O(n log n).
+
+SECTION 4: SPACE COMPLEXITY PROBLEMS
+
+SC-1: Linear Search Space Complexity
+
+Sample Array: {8, 61, 2, 3, 4, 0}
+
+Answer: O(1)
+
+Explanation:
+Linear Search uses only a few extra variables like index and target.
+It does not require extra memory depending on the array size.
+Therefore, auxiliary space complexity is O(1).

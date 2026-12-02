@@ -1,0 +1,35 @@
+TC-2: Iterative Binary Search Complexity
+
+Sample Sorted Array: {0, 2, 3, 4, 8, 61}
+
+Target = 4
+
+Step-by-step searching:
+
+Step 1:
+Low = 0, High = 5
+Mid = (0+5)/2 = 2
+Array[2] = 3
+Since 4 > 3, search the right half.
+
+Step 2:
+Low = 3, High = 5
+Mid = (3+5)/2 = 4
+Array[4] = 8
+Since 4 < 8, search the left half.
+
+Step 3:
+Low = 3, High = 3
+Mid = (3+3)/2 = 3
+Array[3] = 4
+Target found.
+
+Mathematical Equation:
+
+N / 2^k = 1
+
+N = 2^k
+
+k = log2 N
+
+Therefore, worst case time complexity = O(log n).

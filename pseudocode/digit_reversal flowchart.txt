@@ -1,0 +1,21 @@
+Flowchart Steps:
+
+START
+
+INPUT N
+
+SET reverse = 0
+
+Check whether N > 0.
+
+If YES, calculate digit = N MOD 10.
+
+Calculate reverse = reverse * 10 + digit.
+
+Update N = N / 10.
+
+Repeat until N becomes 0.
+
+PRINT reverse.
+
+STOP.

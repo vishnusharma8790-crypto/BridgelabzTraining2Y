@@ -1,0 +1,21 @@
+SC-3: Merge Sort Space Complexity
+
+Extra Memory Allocation
+
+Merge Sort divides the array into smaller subarrays.
+During merging, it requires temporary arrays to store elements.
+This extra memory depends on the size of the input array.
+
+Auxiliary Space Complexity = O(n).
+
+Comparison with In-place Sorting
+
+Merge Sort = O(n)
+Insertion Sort = O(1)
+Quick Sort = O(log n) average (recursion stack)
+
+Conclusion:
+
+Merge Sort requires more extra memory than Insertion Sort because it uses temporary arrays.
+
+Insertion Sort is more space-efficient, while Quick Sort generally uses less auxiliary space than Merge Sort.

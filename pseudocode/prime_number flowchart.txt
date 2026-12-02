@@ -1,0 +1,21 @@
+Flowchart Steps:
+
+START
+
+INPUT N
+
+SET i = 2
+
+Check whether i <= sqrt(N).
+
+If YES, check N MOD i == 0.
+
+If YES, PRINT "Not Prime" and STOP.
+
+If NO, increment i = i + 1.
+
+Repeat the loop.
+
+If the loop condition becomes FALSE, PRINT "Prime".
+
+STOP.

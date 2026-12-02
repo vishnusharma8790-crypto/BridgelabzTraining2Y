@@ -1,0 +1,10 @@
+SC-2: Binary Search Space Complexity
+
+Sample Array: {0, 2, 3, 4, 8, 61}
+
+Answer: O(1)
+
+Explanation:
+Iterative Binary Search uses only three variables: low, high and mid.
+It does not create any extra array.
+Therefore, auxiliary space complexity is O(1).

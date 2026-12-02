@@ -1,0 +1,17 @@
+START
+    INPUT N
+    SET isPrime = TRUE
+
+    FOR i = 2 TO sqrt(N)
+        IF N MOD i == 0 THEN
+            SET isPrime = FALSE
+            BREAK
+        END IF
+    END FOR
+
+    IF isPrime == TRUE THEN
+        PRINT "Prime"
+    ELSE
+        PRINT "Not Prime"
+    END IF
+STOP

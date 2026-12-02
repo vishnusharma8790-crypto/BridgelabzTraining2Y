@@ -1,0 +1,25 @@
+TC-1: Linear Search Time Complexity
+
+Sample Array: {8, 61, 2, 3, 4, 0}
+
+Best Case: O(1)
+
+Target = 8
+
+The element is found at the first position.
+Only one comparison is required.
+Therefore, the best case time complexity is O(1).
+
+Worst Case: O(n)
+
+Target = 0
+
+The element is found at the last position.
+All elements are checked.
+Therefore, the worst case time complexity is O(n).
+
+Average Case: O(n)
+
+The target can be present at any random position.
+On average, approximately (n+1)/2 comparisons are required.
+Therefore, the average case time complexity is O(n).
